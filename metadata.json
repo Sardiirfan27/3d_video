@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Fungsi Python 3D",
+  "description": "Animasi interaktif 3D yang menjelaskan konsep fungsi di Python dengan bahasa mudah dipahami, analogi mesin otomatis, dan ilustrasi visual menarik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
